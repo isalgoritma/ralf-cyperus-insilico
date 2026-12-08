@@ -1,0 +1,4 @@
+ColabFold: Version: 1.6.3
+Biopython: Version: 1.85 | DockQ: Version: 2.1.3
+N_ACAK=10 N_NONRALF=3 SEED=12345 CONTACT_CUTOFF=5.0 THRESH_RMSD=2.0
+MSA_MODE=mmseqs2_uniref_env NUM_MODELS=1 NUM_RECYCLES=3 USE_TEMPLATES=False

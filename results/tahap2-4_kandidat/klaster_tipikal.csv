@@ -1,0 +1,25 @@
+klaster,locus_id,wakil,identitas_ke_wakil,genome
+0,Cfus_L003,False,94.03,Cyperus fuscus
+0,Ciria_L001,False,96.27,Cyperus iria
+0,Ciria_L010,True,100.0,Cyperus iria
+0,Crot1_L002,False,97.78,Cyperus rotundus - Assembly 1
+0,Crot2_L002,False,97.76,Cyperus rotundus - Assembly 2
+1,Ciria_L008,False,95.54,Cyperus iria
+1,Ciria_L009,True,100.0,Cyperus iria
+1,Crot1_L003,False,91.07,Cyperus rotundus - Assembly 1
+1,Crot2_L005,False,91.07,Cyperus rotundus - Assembly 2
+2,Ciria_L012,True,100.0,Cyperus iria
+3,Ciria_L011,True,100.0,Cyperus iria
+3,Crot1_L001,False,93.81,Cyperus rotundus - Assembly 1
+4,Cfus_L004,True,100.0,Cyperus fuscus
+5,Cfus_L005,True,100.0,Cyperus fuscus
+6,Crot1_L009,True,100.0,Cyperus rotundus - Assembly 1
+6,Crot2_L010,False,99.07,Cyperus rotundus - Assembly 2
+7,Ciria_L005,True,100.0,Cyperus iria
+7,Ciria_L019,False,95.19,Cyperus iria
+7,Crot1_L006,False,93.14,Cyperus rotundus - Assembly 1
+7,Crot2_L008,False,93.14,Cyperus rotundus - Assembly 2
+8,Ciria_L006,True,100.0,Cyperus iria
+8,Ciria_L018,False,93.14,Cyperus iria
+8,Crot1_L007,False,95.15,Cyperus rotundus - Assembly 1
+9,Cfus_L007,True,100.0,Cyperus fuscus

@@ -1,0 +1,6 @@
+hmmsearch : # hmmsearch :: search profile(s) against a sequence database | # HMMER 3.4 (Aug 2023); http://hmmer.org/
+cd-hit    : ====== CD-HIT version 4.8.1 (built on Aug 20 2021) ======
+mafft     : v7.505 (2022/Apr/10)
+iqtree    : IQ-TREE multicore version 2.0.7 for Linux 64-bit built Apr  1 2024 | Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor,
+Peptida sinyal ditentukan dengan: SignalP
+HMM_EVALUE=0.001  HMM_Z=50000  MOTIF=Y[IL]SY  MIN_CYS=4  CLUSTER_ID=0.9  SEED=12345  DOMAIN_FALLBACK=60

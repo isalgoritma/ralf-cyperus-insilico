@@ -1,0 +1,49 @@
+locus_id,genome,scaffold,strand,ext_start,ext_end,ada_orf,orf_aa,orf_lengkap,motif_YISY_YLSY,n_cys,lolos_awal
+Cfus_L001,Cyperus fuscus,OZ210602.1,+,10111662,10113728,True,115,True,False,6,False
+Cfus_L002,Cyperus fuscus,OZ210603.1,-,11381656,11383737,True,117,True,False,6,False
+Cfus_L003,Cyperus fuscus,OZ210605.1,+,2054819,2056852,True,134,True,True,6,True
+Cfus_L004,Cyperus fuscus,OZ210609.1,+,2280568,2282559,True,108,True,True,4,True
+Cfus_L005,Cyperus fuscus,OZ210609.1,-,5098152,5100158,True,108,True,True,5,True
+Cfus_L006,Cyperus fuscus,OZ210612.1,+,8175945,8177876,True,136,True,False,6,False
+Cfus_L007,Cyperus fuscus,OZ210612.1,+,8179520,8181514,True,100,True,True,6,True
+Ciria_L001,Cyperus iria,CM091291.1,+,600019,602052,True,134,True,True,6,True
+Ciria_L002,Cyperus iria,CM091295.1,-,6661141,6663213,True,126,True,False,6,False
+Ciria_L003,Cyperus iria,CM091302.1,-,4415885,4417897,True,173,True,True,8,True
+Ciria_L004,Cyperus iria,CM091304.1,+,3464115,3466070,True,98,True,False,6,False
+Ciria_L005,Cyperus iria,CM091304.1,+,3465305,3467269,True,105,True,True,4,True
+Ciria_L006,Cyperus iria,CM091304.1,+,3470768,3472804,True,103,True,True,5,True
+Ciria_L007,Cyperus iria,CM091304.1,+,3474678,3476663,True,104,True,False,5,False
+Ciria_L008,Cyperus iria,CM091304.1,-,5646261,5648267,True,112,True,True,6,True
+Ciria_L009,Cyperus iria,CM091312.1,+,1840054,1842060,True,117,True,True,6,True
+Ciria_L010,Cyperus iria,CM091315.1,-,3240085,3242163,True,135,True,True,6,True
+Ciria_L011,Cyperus iria,CM091318.1,-,2353698,2355668,True,113,True,True,4,True
+Ciria_L012,Cyperus iria,CM091318.1,-,5395285,5397261,True,114,True,True,7,True
+Ciria_L013,Cyperus iria,CM091320.1,-,4114165,4116102,False,0,False,False,0,False
+Ciria_L014,Cyperus iria,CM091321.1,-,6425747,6427831,True,121,True,False,6,False
+Ciria_L015,Cyperus iria,CM091327.1,-,5240515,5242485,True,185,True,True,4,True
+Ciria_L016,Cyperus iria,CM091346.1,-,1770956,1772923,False,0,False,False,0,False
+Ciria_L017,Cyperus iria,CM091349.1,-,3160469,3162454,True,109,True,False,5,False
+Ciria_L018,Cyperus iria,CM091349.1,-,3163594,3165591,True,102,True,True,5,True
+Ciria_L019,Cyperus iria,CM091349.1,-,3167243,3169207,True,104,True,True,4,True
+Ciria_L020,Cyperus iria,CM091349.1,-,3168448,3170403,True,97,True,False,6,False
+Crot1_L001,Cyperus rotundus - Assembly 1,CM116641.1,-,5028200,5030170,True,113,True,True,4,True
+Crot1_L002,Cyperus rotundus - Assembly 1,CM116646.1,-,6276195,6278228,True,135,True,True,6,True
+Crot1_L003,Cyperus rotundus - Assembly 1,CM116652.1,-,2313223,2315238,True,112,True,True,6,True
+Crot1_L004,Cyperus rotundus - Assembly 1,CM116665.1,-,4430572,4432617,True,120,True,False,6,False
+Crot1_L005,Cyperus rotundus - Assembly 1,CM116677.1,+,1337493,1339436,True,96,True,False,6,False
+Crot1_L006,Cyperus rotundus - Assembly 1,CM116677.1,+,1344641,1346599,True,102,True,True,4,True
+Crot1_L007,Cyperus rotundus - Assembly 1,CM116677.1,+,1350738,1352726,True,103,True,True,4,True
+Crot1_L008,Cyperus rotundus - Assembly 1,CM116677.1,+,1353565,1355550,True,100,True,False,5,False
+Crot1_L009,Cyperus rotundus - Assembly 1,CM116681.1,+,2843626,2845638,True,107,True,True,5,True
+Crot1_L010,Cyperus rotundus - Assembly 1,CM116689.1,-,210406,212370,False,0,False,False,0,False
+Crot2_L001,Cyperus rotundus - Assembly 2,CM126989.1,+,5982766,5984736,True,182,True,True,5,True
+Crot2_L002,Cyperus rotundus - Assembly 2,CM126993.1,-,6436461,6438494,True,134,True,True,6,True
+Crot2_L003,Cyperus rotundus - Assembly 2,CM126997.1,-,1037191,1039236,True,120,True,False,6,False
+Crot2_L004,Cyperus rotundus - Assembly 2,CM126997.1,+,2194524,2196569,True,120,True,False,6,False
+Crot2_L005,Cyperus rotundus - Assembly 2,CM127006.1,+,3952380,3954392,True,112,True,True,6,True
+Crot2_L006,Cyperus rotundus - Assembly 2,CM127024.1,-,2930837,2932822,True,104,True,False,5,False
+Crot2_L007,Cyperus rotundus - Assembly 2,CM127024.1,-,2950800,2952836,True,67,True,False,1,False
+Crot2_L008,Cyperus rotundus - Assembly 2,CM127024.1,-,2954809,2956773,True,102,True,True,4,True
+Crot2_L009,Cyperus rotundus - Assembly 2,CM127024.1,-,2962028,2963971,True,96,True,False,6,False
+Crot2_L010,Cyperus rotundus - Assembly 2,CM127029.1,+,2668086,2670098,True,107,True,True,5,True
+Crot2_L011,Cyperus rotundus - Assembly 2,CM127032.1,+,2865434,2867398,False,0,False,False,0,False

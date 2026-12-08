@@ -1,0 +1,16 @@
+RINGKASAN TAHAP 5-6 (dibuat otomatis; salin angkanya ke laporan, jangan mengarang angka lain)
+Validasi 6A5E: RMSD kompleks 11.01 A | RMSD reseptor 10.87 A | RMSD ligan 14.53 A | ipTM 0.80 | DockQ rerata antarmuka 0.28 (antarmuka RALF: 0.41) -> TIDAK LOLOS (ambang 2.0 A pada RMSD kompleks)
+Diagnosa 6A5E: RMSD FER saja 0.9 A, LLG2 saja 0.7 A; RMSD peptida di kerangka lokal 2.6 A (reseptor lokal 7.7 A, 67 residu)
+Kompleks terukur: 27 dari 27 direncanakan | dipotong karena waktu: tidak ada
+Kontrol negatif terukur: 13 (acakan 10, non-RALF 3)
+Skor utama: S4 (ipTM,overlap,hpepdock_balik,konservasi) | mu=0.362, sd=0.137, ambang mu+2sd=0.637
+Kontrol positif: POS_6A5E S=0.605 z=1.77; POS_RALF23dom S=0.763 z=2.92; POS_AtRALF1dom S=0.587 z=1.64; POS_AtRALF22dom S=0.750 z=2.83 | melewati ambang: False
+Kandidat: 10 dinilai, 9 melewati mu+2sd. Teratas: Cfus_L004 (S=0.803), Ciria_L012 (S=0.794), Ciria_L011 (S=0.732)
+Sensitivitas bobot: Spearman acak median 0.90, minimum 0.05
+Spearman ipTM vs HPEPDOCK (kandidat): -0.06
+
+PENYIMPANGAN DARI PROPOSAL YANG HARUS DITULIS DI LAPORAN:
+- ColabFold (MODE cepat): 1 model per kompleks (bawaan template: 5; ini penyimpangan), 3 recycle, tanpa relaksasi Amber, tanpa template, MSA mode mmseqs2_uniref_env.
+- Kontrol negatif acakan tidak punya MSA homolog untuk rantai peptida, sedangkan kandidat dan kontrol positif punya; ini dapat menaikkan skor kandidat/positif secara tidak adil (bias MSA).
+- Overlap antarmuka = Jaccard residu reseptor (FER+LLG2) yang berkontak <= 5.0 A dengan peptida, dibanding RALF23 pada 6A5E.
+- Kontrol negatif berarti 'diharapkan lebih rendah', bukan terbukti tidak mengikat. Skor adalah prioritas relatif, bukan afinitas.

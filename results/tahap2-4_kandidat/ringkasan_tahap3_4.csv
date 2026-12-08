@@ -1,0 +1,6 @@
+genome,lokus,ada_orf,motif,hmm_hit,peptida_sinyal,tipikal,atipikal,cek_manual
+Cyperus fuscus,7,7,4,7,6,4,3,0
+Cyperus iria,20,18,12,18,16,10,8,2
+Cyperus rotundus - Assembly 1,10,9,6,9,9,6,3,1
+Cyperus rotundus - Assembly 2,11,10,5,9,8,4,6,1
+TOTAL,48,44,27,43,39,24,20,4
