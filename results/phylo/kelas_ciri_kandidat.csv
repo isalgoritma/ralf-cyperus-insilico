@@ -1,0 +1,45 @@
+locus_id,genome,kategori,orf_aa,n_cys,YISY,motif_YILSY,RRXL_hulu_motif,kelas_ciri
+Cfus_L001,Cyperus fuscus,atipikal,115,6,False,False,True,perantara (cek manual)
+Cfus_L002,Cyperus fuscus,atipikal,117,6,False,False,True,perantara (cek manual)
+Cfus_L003,Cyperus fuscus,tipikal,134,6,True,True,True,mirip klade I-III
+Cfus_L004,Cyperus fuscus,tipikal,108,4,True,True,True,mirip klade I-III
+Cfus_L005,Cyperus fuscus,tipikal,108,5,True,True,True,mirip klade I-III
+Cfus_L006,Cyperus fuscus,atipikal,136,6,False,False,False,mirip klade IV
+Cfus_L007,Cyperus fuscus,tipikal,100,6,True,True,True,mirip klade I-III
+Ciria_L001,Cyperus iria,tipikal,134,6,True,True,True,mirip klade I-III
+Ciria_L002,Cyperus iria,atipikal,126,6,False,False,True,perantara (cek manual)
+Ciria_L003,Cyperus iria,atipikal,173,8,True,True,False,perantara (cek manual)
+Ciria_L004,Cyperus iria,atipikal,98,6,False,False,False,mirip klade IV
+Ciria_L005,Cyperus iria,tipikal,105,4,True,True,True,mirip klade I-III
+Ciria_L006,Cyperus iria,tipikal,103,5,True,True,True,mirip klade I-III
+Ciria_L007,Cyperus iria,atipikal,104,5,False,False,True,perantara (cek manual)
+Ciria_L008,Cyperus iria,tipikal,112,6,True,True,True,mirip klade I-III
+Ciria_L009,Cyperus iria,tipikal,117,6,True,True,True,mirip klade I-III
+Ciria_L010,Cyperus iria,tipikal,135,6,True,True,True,mirip klade I-III
+Ciria_L011,Cyperus iria,tipikal,113,4,True,True,True,mirip klade I-III
+Ciria_L012,Cyperus iria,tipikal,114,7,True,True,True,mirip klade I-III
+Ciria_L014,Cyperus iria,atipikal,121,6,False,False,True,perantara (cek manual)
+Ciria_L015,Cyperus iria,atipikal,185,4,True,True,True,mirip klade I-III
+Ciria_L017,Cyperus iria,atipikal,109,5,False,False,True,perantara (cek manual)
+Ciria_L018,Cyperus iria,tipikal,102,5,True,True,True,mirip klade I-III
+Ciria_L019,Cyperus iria,tipikal,104,4,True,True,True,mirip klade I-III
+Ciria_L020,Cyperus iria,atipikal,97,6,False,False,False,mirip klade IV
+Crot1_L001,Cyperus rotundus - Assembly 1,tipikal,113,4,True,True,True,mirip klade I-III
+Crot1_L002,Cyperus rotundus - Assembly 1,tipikal,135,6,True,True,True,mirip klade I-III
+Crot1_L003,Cyperus rotundus - Assembly 1,tipikal,112,6,True,True,True,mirip klade I-III
+Crot1_L004,Cyperus rotundus - Assembly 1,atipikal,120,6,False,False,True,perantara (cek manual)
+Crot1_L005,Cyperus rotundus - Assembly 1,atipikal,96,6,False,False,False,mirip klade IV
+Crot1_L006,Cyperus rotundus - Assembly 1,tipikal,102,4,True,True,True,mirip klade I-III
+Crot1_L007,Cyperus rotundus - Assembly 1,tipikal,103,4,True,True,True,mirip klade I-III
+Crot1_L008,Cyperus rotundus - Assembly 1,atipikal,100,5,False,False,True,perantara (cek manual)
+Crot1_L009,Cyperus rotundus - Assembly 1,tipikal,107,5,True,True,False,perantara (cek manual)
+Crot2_L001,Cyperus rotundus - Assembly 2,atipikal,182,5,True,True,True,mirip klade I-III
+Crot2_L002,Cyperus rotundus - Assembly 2,tipikal,134,6,True,True,True,mirip klade I-III
+Crot2_L003,Cyperus rotundus - Assembly 2,atipikal,120,6,False,False,True,perantara (cek manual)
+Crot2_L004,Cyperus rotundus - Assembly 2,atipikal,120,6,False,False,True,perantara (cek manual)
+Crot2_L005,Cyperus rotundus - Assembly 2,tipikal,112,6,True,True,True,mirip klade I-III
+Crot2_L006,Cyperus rotundus - Assembly 2,atipikal,104,5,False,False,True,perantara (cek manual)
+Crot2_L007,Cyperus rotundus - Assembly 2,atipikal,67,1,False,False,False,mirip klade IV
+Crot2_L008,Cyperus rotundus - Assembly 2,tipikal,102,4,True,True,True,mirip klade I-III
+Crot2_L009,Cyperus rotundus - Assembly 2,atipikal,96,6,False,False,False,mirip klade IV
+Crot2_L010,Cyperus rotundus - Assembly 2,tipikal,107,5,True,True,False,perantara (cek manual)
