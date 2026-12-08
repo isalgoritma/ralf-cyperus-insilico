@@ -23,3 +23,6 @@ IQ-TREE 2.0.7, Biopython 1.85, DockQ 2.1.3; seed 12345; GPU Tesla T4.
 
 ## Keterbatasan
 1 model per kompleks; HPEPDOCK dipotong 30 residu; bias MSA pada kontrol acakan; skor = prioritas relatif.
+
+
+Sel penetapan klade pada notebook 03 (Tingkat 2) belum menghasilkan keluaran karena label klade acuan belum dipetakan. Kandidat dikelompokkan menurut ciri motif dan RRXL (results/phylo/kelas_ciri_kandidat.csv)
